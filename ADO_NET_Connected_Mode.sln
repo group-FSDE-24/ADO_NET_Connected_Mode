@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADO_NET_Connected_Mode", "ADO_NET_Connected_Mode\ADO_NET_Connected_Mode.csproj", "{8781ADB4-3FCE-4783-B3B3-474467ECA5CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8781ADB4-3FCE-4783-B3B3-474467ECA5CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8781ADB4-3FCE-4783-B3B3-474467ECA5CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8781ADB4-3FCE-4783-B3B3-474467ECA5CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8781ADB4-3FCE-4783-B3B3-474467ECA5CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {287B8F11-4E03-4487-A5D2-D2FBB29393E4}
+	EndGlobalSection
+EndGlobal
